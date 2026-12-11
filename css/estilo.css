@@ -82,4 +82,6 @@ footer .folio{color:#b9b6ae}
  .textos{columns:1}
  .heroe img{max-height:none}
 }
+nav a{white-space:nowrap}
+@media (min-width:761px) and (max-width:1050px){nav{gap:.9rem;font-size:.72rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tarjeta{transition:none}}
