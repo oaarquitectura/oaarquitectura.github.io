@@ -16,7 +16,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--acento)}
 .folio,dt{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
 .sub{letter-spacing:.2em;text-transform:uppercase;font-size:.85rem;border-top:2px solid var(--acento);padding-top:.8rem;display:inline-block}
 .intro{display:flex;align-items:center;gap:clamp(1.2rem,3vw,2.5rem);padding-top:1.6rem;padding-bottom:0}
-.intro .logo{width:170px}
+.intro .logo{width:130px}
 .intro h1{font-size:clamp(1.1rem,2.2vw,1.5rem);letter-spacing:.2em;text-transform:uppercase;margin:0}
 .intro p{margin:.2rem 0 0;color:var(--gris);font-size:1rem}
 #proyectos{padding-top:0}
@@ -75,7 +75,7 @@ footer .folio{color:#b9b6ae}
  nav a{padding:.8rem 0;font-size:1rem}
  .tarjetas{grid-template-columns:1fr}
  .intro{flex-direction:column;align-items:flex-start;gap:.9rem}
- .intro .logo{width:140px}
+ .intro .logo{width:120px}
  nav a.pdf{align-self:flex-start;padding:.4rem 1rem;margin-top:.6rem}
  .sobre,.par{grid-template-columns:1fr}
  .retrato{max-width:220px}
