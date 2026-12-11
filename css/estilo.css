@@ -1,0 +1,85 @@
+:root{--papel:#faf8f4;--tinta:#2f3437;--gris:#7d7f80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:1.125rem/1.6 "Crimson Pro","Minion Pro",Georgia,serif}
+h1,h2,nav,.folio,.sub,.num,.nombre,.boton,.menu,dt,dd,strong,.grande,.siguiente{font-family:"Century Gothic","Questrial",system-ui,sans-serif}
+h1,h2{font-weight:400;line-height:1.15;margin:0 0 .6rem}
+h1{font-size:clamp(1.8rem,5vw,2.8rem)}h2{font-size:clamp(1.3rem,3vw,1.7rem)}
+a{color:inherit}img{max-width:100%;height:auto;display:block}figure{margin:0}
+.barra{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem clamp(1rem,4vw,3rem);background:var(--papel);border-bottom:1px solid #e6e2da}
+.marca img{height:26px;width:auto}
+nav{display:flex;gap:1.6rem;font-size:.85rem}
+nav a{text-decoration:none;padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--acento)}
+.menu{display:none;background:none;border:1px solid var(--tinta);border-radius:2px;padding:.45rem .9rem;color:inherit;font-size:.8rem}
+.ancho{max-width:1200px;margin:0 auto;padding:clamp(1.4rem,4vw,3rem) clamp(1rem,4vw,3rem)}
+.folio,dt{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+.sub{letter-spacing:.2em;text-transform:uppercase;font-size:.85rem;border-top:2px solid var(--acento);padding-top:.8rem;display:inline-block}
+.intro{display:flex;align-items:center;gap:clamp(1.2rem,3vw,2.5rem);padding-top:1.6rem;padding-bottom:0}
+.intro .logo{width:170px}
+.intro h1{font-size:clamp(1.1rem,2.2vw,1.5rem);letter-spacing:.2em;text-transform:uppercase;margin:0}
+.intro p{margin:.2rem 0 0;color:var(--gris);font-size:1rem}
+#proyectos{padding-top:0}
+.tarjetas{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 1.4rem;margin-top:1.4rem}
+.tarjeta{display:flex;flex-direction:column;text-decoration:none;transition:transform .2s}
+.tarjeta:hover{transform:translateY(-4px)}
+.foto{display:block;aspect-ratio:3/2;overflow:hidden;background:#fff;border-bottom:3px solid var(--c)}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto.dibujo img{object-fit:contain;padding:4%}
+.tarjeta .num{color:var(--c);font-size:1.2rem;margin-top:.6rem}
+nav a.pdf{border:1px solid currentColor;padding:.2rem .8rem}
+.tarjeta .nombre{font-size:1rem}
+.sobre{display:grid;grid-template-columns:260px 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
+.retrato img{border-radius:50% / 50%;aspect-ratio:4/5;object-fit:cover;width:100%}
+.entrada{font-size:1.3rem;max-width:36em}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.4rem 0 0}
+dd{margin:.3rem 0 0;font-size:.85rem;line-height:1.5}
+.heroe{background:#fff}
+.heroe figure{max-width:1500px;margin:0 auto}
+.heroe img{width:100%;max-height:82vh;object-fit:contain}
+.cabeza{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;border-bottom:1px solid var(--tinta);align-items:end}
+.cabeza .num{font-family:"Century Gothic","Questrial",sans-serif;color:var(--acento);font-size:3.4rem;line-height:1}
+.cabeza dl{margin:0}
+.textos{columns:2;column-gap:3rem}
+.textos p{margin:0 0 1rem;break-inside:avoid}
+strong{font-size:.85em}
+section figure+figure{margin-top:1.4rem}
+section figure img{width:100%}
+.linea img{mix-blend-mode:multiply}
+.alta img{width:auto;max-height:90vh;margin:0 auto}
+.chica{max-width:520px;margin:0 auto}
+.par{display:grid;grid-template-columns:1.5fr 1fr;gap:1.4rem;align-items:start}
+.par figure+figure{margin:0}
+.dos{display:grid;grid-template-columns:2fr 1fr;gap:2rem;align-items:center}
+.dos .textos{columns:1}
+[data-ampliar]{cursor:zoom-in}
+.siguiente{display:block;text-decoration:none;padding:2.2rem clamp(1rem,4vw,3rem);border-top:2px solid var(--acento);text-align:right;font-size:1.3rem}
+.siguiente .folio{display:block}
+footer{background:#35393c;color:#f4f1ea;padding:clamp(2.5rem,7vw,5rem) clamp(1rem,4vw,3rem)}
+footer .grande{font-size:clamp(1.4rem,4vw,2rem);margin-top:0}
+footer .folio{color:#b9b6ae}
+.boton{display:inline-block;border:1px solid currentColor;padding:.7rem 1.2rem;text-decoration:none;font-size:.85rem;border-radius:2px}
+.visor{position:fixed;inset:0;z-index:10;background:var(--papel);overflow:auto;display:flex}
+.visor img{margin:auto;max-width:96vw;max-height:96vh;cursor:zoom-in}
+.visor.zoom img{max-width:none;max-height:none;width:250vw;cursor:zoom-out}
+.visor button{position:fixed;top:.8rem;right:.8rem;font:1.6rem/1 system-ui;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--tinta);background:var(--papel);color:var(--tinta);cursor:pointer}
+@media (max-width:900px){
+ .cabeza,.dos{grid-template-columns:1fr}
+ dl{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+ body{font-size:1.05rem}
+ .menu{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--papel);border-bottom:1px solid #e6e2da;padding:.4rem 1rem 1rem}
+ nav.abierto{display:flex}
+ nav a{padding:.8rem 0;font-size:1rem}
+ .tarjetas{grid-template-columns:1fr}
+ .intro{flex-direction:column;align-items:flex-start;gap:.9rem}
+ .intro .logo{width:140px}
+ nav a.pdf{align-self:flex-start;padding:.4rem 1rem;margin-top:.6rem}
+ .sobre,.par{grid-template-columns:1fr}
+ .retrato{max-width:220px}
+ .textos{columns:1}
+ .heroe img{max-height:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tarjeta{transition:none}}
