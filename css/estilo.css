@@ -30,7 +30,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--acento)}
 nav a.pdf{border:1px solid currentColor;padding:.2rem .8rem}
 .tarjeta .nombre{font-size:1rem}
 .sobre{display:grid;grid-template-columns:260px 1fr;gap:clamp(1.5rem,5vw,4rem);align-items:start}
-.retrato img{border-radius:50% / 50%;aspect-ratio:4/5;object-fit:cover;width:100%}
+.retrato img{aspect-ratio:4/5;object-fit:contain;object-position:left bottom;width:100%}
 .entrada{font-size:1.3rem;max-width:36em}
 dl{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin:1.4rem 0 0}
 dd{margin:.3rem 0 0;font-size:.85rem;line-height:1.5}
